@@ -2,7 +2,7 @@
 **Analysis of Algorithms Project**
 
 ## 📌 Motivation
-Modern astronomical surveys generate massive, high-dimensional datasets that require scalable computational solutions. This project explores the algorithmic challenges of processing large-scale astrophysical data—specifically focusing on spatial partitioning and graph construction across more than 1.5 million celestial records to uncover the underlying macro-structures of the universe.
+Modern astronomical surveys generate massive, high-dimensional datasets that require scalable computational solutions. This project explores the algorithmic challenges of processing large-scale astrological data—specifically focusing on spatial partitioning and graph construction across more than 1.5 million celestial records to uncover the underlying macro-structures of the universe.
 
 ---
 
