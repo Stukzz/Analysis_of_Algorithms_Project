@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+  <title>Search Radius Sensitivity &amp; HEALPix Boundary Recall Loss (N = M = 50,000)</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #1e293b; }
+    .title { font-size: 18px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; fill: #475569; }
+    .axis-label { font-size: 13px; font-weight: 600; fill: #334155; }
+    .tick { font-size: 11px; fill: #475569; }
+    .legend { font-size: 11.5px; fill: #1e293b; }
+    .note { font-size: 10.5px; fill: #64748b; }
+  </style>
+  <rect x="0" y="0" width="920" height="480" fill="#ffffff" rx="8"/>
+  <text x="74" y="32" class="title">Search Radius Sensitivity &amp; HEALPix Boundary Recall Loss (N = M = 50,000)</text>
+  <text x="74" y="52" class="subtitle">Runtime vs. angular match tolerance r (left axis) and HEALPix nest4096 exact-key miss rate (right axis, dashed)</text>
+  <rect x="74" y="74" width="606" height="338" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="74" y1="412.0" x2="680" y2="412.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="416.0" text-anchor="end" class="tick">0.00s</text>
+  <text x="688" y="416.0" text-anchor="start" class="tick" style="fill:#7c3aed">0.0%</text>
+  <line x1="74" y1="344.4" x2="680" y2="344.4" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="348.4" text-anchor="end" class="tick">0.38s</text>
+  <text x="688" y="348.4" text-anchor="start" class="tick" style="fill:#7c3aed">2.8%</text>
+  <line x1="74" y1="276.8" x2="680" y2="276.8" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="280.8" text-anchor="end" class="tick">0.76s</text>
+  <text x="688" y="280.8" text-anchor="start" class="tick" style="fill:#7c3aed">5.6%</text>
+  <line x1="74" y1="209.2" x2="680" y2="209.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="213.2" text-anchor="end" class="tick">1.14s</text>
+  <text x="688" y="213.2" text-anchor="start" class="tick" style="fill:#7c3aed">8.4%</text>
+  <line x1="74" y1="141.6" x2="680" y2="141.6" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="145.6" text-anchor="end" class="tick">1.53s</text>
+  <text x="688" y="145.6" text-anchor="start" class="tick" style="fill:#7c3aed">11.2%</text>
+  <line x1="74" y1="74.0" x2="680" y2="74.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="66" y="78.0" text-anchor="end" class="tick">1.91s</text>
+  <text x="688" y="78.0" text-anchor="start" class="tick" style="fill:#7c3aed">14.0%</text>
+  <line x1="74.0" y1="74" x2="74.0" y2="412" stroke="#f1f5f9"/>
+  <text x="74.0" y="432" text-anchor="middle" class="tick">0.25"</text>
+  <line x1="195.2" y1="74" x2="195.2" y2="412" stroke="#f1f5f9"/>
+  <text x="195.2" y="432" text-anchor="middle" class="tick">0.5"</text>
+  <line x1="316.4" y1="74" x2="316.4" y2="412" stroke="#f1f5f9"/>
+  <text x="316.4" y="432" text-anchor="middle" class="tick">1"</text>
+  <line x1="437.6" y1="74" x2="437.6" y2="412" stroke="#f1f5f9"/>
+  <text x="437.6" y="432" text-anchor="middle" class="tick">2"</text>
+  <line x1="558.8" y1="74" x2="558.8" y2="412" stroke="#f1f5f9"/>
+  <text x="558.8" y="432" text-anchor="middle" class="tick">5"</text>
+  <line x1="680.0" y1="74" x2="680.0" y2="412" stroke="#f1f5f9"/>
+  <text x="680.0" y="432" text-anchor="middle" class="tick">10"</text>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.4" points="74.0,385.2 195.2,378.6 316.4,362.1 437.6,327.7 558.8,246.9 680.0,110.2"/>
+  <circle cx="74.0" cy="385.2" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <circle cx="195.2" cy="378.6" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <circle cx="316.4" cy="362.1" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <circle cx="437.6" cy="327.7" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <circle cx="558.8" cy="246.9" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <circle cx="680.0" cy="110.2" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1"/>
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="74.0,360.5 195.2,365.4 316.4,359.8 437.6,359.0 558.8,343.0 680.0,342.9"/>
+  <circle cx="74.0" cy="360.5" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <circle cx="195.2" cy="365.4" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <circle cx="316.4" cy="359.8" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <circle cx="437.6" cy="359.0" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <circle cx="558.8" cy="343.0" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <circle cx="680.0" cy="342.9" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1"/>
+  <polyline fill="none" stroke="#059669" stroke-width="2.4" points="74.0,394.5 195.2,394.2 316.4,372.9 437.6,393.5 558.8,389.0 680.0,374.5"/>
+  <circle cx="74.0" cy="394.5" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <circle cx="195.2" cy="394.2" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <circle cx="316.4" cy="372.9" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <circle cx="437.6" cy="393.5" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <circle cx="558.8" cy="389.0" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <circle cx="680.0" cy="374.5" r="3.6" fill="#059669" stroke="#fff" stroke-width="1"/>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="74.0,391.2 195.2,389.8 316.4,389.2 437.6,389.4 558.8,392.2 680.0,387.1"/>
+  <circle cx="74.0" cy="391.2" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <circle cx="195.2" cy="389.8" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <circle cx="316.4" cy="389.2" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <circle cx="437.6" cy="389.4" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <circle cx="558.8" cy="392.2" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <circle cx="680.0" cy="387.1" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1"/>
+  <polyline fill="none" stroke="#9333ea" stroke-width="2.2" stroke-dasharray="6,4" points="74.0,407.9 195.2,405.8 316.4,401.1 437.6,375.6 558.8,264.2 680.0,130.3"/>
+  <rect x="70.5" y="404.4" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="74.0" y="398.9" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">0.17%</text>
+  <rect x="191.7" y="402.3" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="195.2" y="396.8" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">0.26%</text>
+  <rect x="312.9" y="397.6" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="316.4" y="392.1" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">0.45%</text>
+  <rect x="434.1" y="372.1" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="437.6" y="366.6" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">1.50%</text>
+  <rect x="555.3" y="260.7" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="558.8" y="255.2" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">6.12%</text>
+  <rect x="676.5" y="126.8" width="7" height="7" fill="#9333ea" stroke="#fff"/>
+  <text x="680.0" y="121.3" text-anchor="middle" class="note" style="fill:#7c3aed;font-weight:600">11.65%</text>
+  <text x="377.0" y="462" text-anchor="middle" class="axis-label">Angular Match Radius r [arcsec]</text>
+  <text x="20" y="243.0" text-anchor="middle" class="axis-label" transform="rotate(-90 20 243.0)">Total Runtime [seconds]</text>
+  <text x="736" y="243.0" text-anchor="middle" class="axis-label" style="fill:#7c3aed" transform="rotate(90 736 243.0)">HEALPix Boundary Miss Rate [%]</text>
+  <text x="760" y="92" class="axis-label">Series</text>
+  <line x1="760" y1="112" x2="778" y2="112" stroke="#d97706" stroke-width="2.6"/>
+  <text x="784" y="116" class="legend">Plane Sweep</text>
+  <line x1="760" y1="138" x2="778" y2="138" stroke="#2563eb" stroke-width="2.6"/>
+  <text x="784" y="142" class="legend">3D KD-Tree</text>
+  <line x1="760" y1="164" x2="778" y2="164" stroke="#059669" stroke-width="2.6"/>
+  <text x="784" y="168" class="legend">Spatial Hash Grid</text>
+  <line x1="760" y1="190" x2="778" y2="190" stroke="#7c3aed" stroke-width="2.6"/>
+  <text x="784" y="194" class="legend">HEALPix Hash Join</text>
+  <line x1="760" y1="216" x2="778" y2="216" stroke="#9333ea" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="784" y="220" class="legend" style="fill:#7c3aed">HEALPix Miss %</text>
+</svg>

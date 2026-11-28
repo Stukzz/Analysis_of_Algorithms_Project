@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="560" viewBox="0 0 940 560">
+  <title>Spatial Graph Construction: EMST &amp; Voronoi Runtime Scaling (Log–Log)</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #1e293b; }
+    .title { font-size: 18px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; fill: #475569; }
+    .axis-label { font-size: 13px; font-weight: 600; fill: #1e293b; }
+    .tick { font-size: 11px; fill: #475569; }
+    .legend { font-size: 11.5px; fill: #1e293b; }
+    .note { font-size: 10.5px; fill: #475569; }
+  </style>
+  <rect x="0" y="0" width="940" height="560" fill="#ffffff" rx="8"/>
+  <text x="88" y="32" class="title">Spatial Graph Construction: EMST &amp; Voronoi Runtime Scaling (Log–Log)</text>
+  <text x="88" y="52" class="subtitle">Euclid ERO Perseus Galaxies (N = 200 → 50,000, pure Python standard library)</text>
+  <rect x="88" y="74" width="582" height="414" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="49.1" y1="74" x2="49.1" y2="488" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="49.1" y="508" text-anchor="middle" class="tick">10²</text>
+  <line x1="115.6" y1="74" x2="115.6" y2="488" stroke="#f1f5f9"/>
+  <line x1="203.4" y1="74" x2="203.4" y2="488" stroke="#f1f5f9"/>
+  <line x1="269.9" y1="74" x2="269.9" y2="488" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="269.9" y="508" text-anchor="middle" class="tick">10³</text>
+  <line x1="336.3" y1="74" x2="336.3" y2="488" stroke="#f1f5f9"/>
+  <line x1="424.1" y1="74" x2="424.1" y2="488" stroke="#f1f5f9"/>
+  <line x1="490.6" y1="74" x2="490.6" y2="488" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="490.6" y="508" text-anchor="middle" class="tick">10⁴</text>
+  <line x1="557.0" y1="74" x2="557.0" y2="488" stroke="#f1f5f9"/>
+  <line x1="644.9" y1="74" x2="644.9" y2="488" stroke="#f1f5f9"/>
+  <text x="644.9" y="508" text-anchor="middle" class="tick">50k</text>
+  <line x1="88" y1="488.0" x2="670" y2="488.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="492.0" text-anchor="end" class="tick">10⁻⁴s</text>
+  <line x1="88" y1="436.2" x2="670" y2="436.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="440.2" text-anchor="end" class="tick">10⁻³s</text>
+  <line x1="88" y1="384.5" x2="670" y2="384.5" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="388.5" text-anchor="end" class="tick">10⁻²s</text>
+  <line x1="88" y1="332.8" x2="670" y2="332.8" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="336.8" text-anchor="end" class="tick">10⁻¹s</text>
+  <line x1="88" y1="281.0" x2="670" y2="281.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="285.0" text-anchor="end" class="tick">10⁰s</text>
+  <line x1="88" y1="229.2" x2="670" y2="229.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="233.2" text-anchor="end" class="tick">10¹s</text>
+  <line x1="88" y1="177.5" x2="670" y2="177.5" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="181.5" text-anchor="end" class="tick">10²s</text>
+  <line x1="88" y1="125.8" x2="670" y2="125.8" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="129.8" text-anchor="end" class="tick">10³s</text>
+  <line x1="88" y1="74.0" x2="670" y2="74.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="78" y="78.0" text-anchor="end" class="tick">10⁴s</text>
+  <line x1="336.3" y1="275.8" x2="644.9" y2="123.2" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6,4" opacity="0.65"/>
+  <circle cx="644.9" cy="123.2" r="4" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+  <text x="638.9" y="115.2" text-anchor="end" class="note" style="fill:#dc2626;font-weight:600">Est. at 50k: ~19 min</text>
+  <line x1="424.1" y1="268.1" x2="644.9" y2="164.6" stroke="#d97706" stroke-width="1.8" stroke-dasharray="6,4" opacity="0.65"/>
+  <circle cx="644.9" cy="164.6" r="4" fill="#fff" stroke="#d97706" stroke-width="2"/>
+  <text x="638.9" y="179.6" text-anchor="end" class="note" style="fill:#d97706;font-weight:600">Est. at 50k: ~3 min</text>
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.6" points="115.6,398.6 203.4,353.5 269.9,314.1 336.3,275.8"/>
+  <circle cx="115.6" cy="398.6" r="3.6" fill="#dc2626" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="203.4" cy="353.5" r="3.6" fill="#dc2626" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="269.9" cy="314.1" r="3.6" fill="#dc2626" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="336.3" cy="275.8" r="3.6" fill="#dc2626" stroke="#fff" stroke-width="1.1"/>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.6" points="115.6,416.1 203.4,373.2 269.9,340.2 336.3,309.4 424.1,268.1"/>
+  <circle cx="115.6" cy="416.1" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="203.4" cy="373.2" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="269.9" cy="340.2" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="336.3" cy="309.4" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="424.1" cy="268.1" r="3.6" fill="#d97706" stroke="#fff" stroke-width="1.1"/>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="4,2" points="115.6,410.0 203.4,385.2 269.9,367.1 336.3,352.7 424.1,330.1 490.6,315.6 578.4,291.1 644.9,275.0"/>
+  <circle cx="115.6" cy="410.0" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="203.4" cy="385.2" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="269.9" cy="367.1" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="336.3" cy="352.7" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="424.1" cy="330.1" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="490.6" cy="315.6" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="578.4" cy="291.1" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="644.9" cy="275.0" r="3.6" fill="#7c3aed" stroke="#fff" stroke-width="1.1"/>
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="115.6,416.4 203.4,390.7 269.9,372.3 336.3,358.6 424.1,335.0 490.6,321.0 578.4,295.6 644.9,280.0"/>
+  <circle cx="115.6" cy="416.4" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="203.4" cy="390.7" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="269.9" cy="372.3" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="336.3" cy="358.6" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="424.1" cy="335.0" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="490.6" cy="321.0" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="578.4" cy="295.6" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="644.9" cy="280.0" r="3.6" fill="#2563eb" stroke="#fff" stroke-width="1.1"/>
+  <polyline fill="none" stroke="#059669" stroke-width="2.6" points="115.6,441.4 203.4,419.6 269.9,402.9 336.3,385.6 424.1,366.7 490.6,350.3 578.4,329.3 644.9,311.4"/>
+  <circle cx="115.6" cy="441.4" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="203.4" cy="419.6" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="269.9" cy="402.9" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="336.3" cy="385.6" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="424.1" cy="366.7" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="490.6" cy="350.3" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="578.4" cy="329.3" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <circle cx="644.9" cy="311.4" r="3.6" fill="#059669" stroke="#fff" stroke-width="1.1"/>
+  <text x="379.0" y="540" text-anchor="middle" class="axis-label">Number of Perseus Galaxies N (log scale)</text>
+  <text x="24" y="281.0" text-anchor="middle" class="axis-label" transform="rotate(-90 24 281.0)">Execution Time [seconds, log scale]</text>
+  <text x="688" y="88" class="axis-label">Algorithms (Empirical Fit)</text>
+  <line x1="688" y1="108" x2="708" y2="108" stroke="#dc2626" stroke-width="2.8"/>
+  <text x="714" y="112" class="legend" style="font-weight:600">Naive Kruskal — Θ(N² log N)</text>
+  <text x="714" y="126" class="note">Measured scaling: ~ N^2.38</text>
+  <line x1="688" y1="152" x2="708" y2="152" stroke="#d97706" stroke-width="2.8"/>
+  <text x="714" y="156" class="legend" style="font-weight:600">Naive Prim — Θ(N²)</text>
+  <text x="714" y="170" class="note">Measured scaling: ~ N^1.99</text>
+  <line x1="688" y1="196" x2="708" y2="196" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="4,2"/>
+  <text x="714" y="200" class="legend" style="font-weight:600">Full Pipeline (Del+Vor+EMST)</text>
+  <text x="714" y="214" class="note">Measured scaling: ~ N^1.06</text>
+  <line x1="688" y1="240" x2="708" y2="240" stroke="#2563eb" stroke-width="2.8"/>
+  <text x="714" y="244" class="legend" style="font-weight:600">Delaunay + Kruskal — O(N log N)</text>
+  <text x="714" y="258" class="note">Measured scaling: ~ N^1.06</text>
+  <line x1="688" y1="284" x2="708" y2="284" stroke="#059669" stroke-width="2.8"/>
+  <text x="714" y="288" class="legend" style="font-weight:600">Voronoi Dual — O(N)</text>
+  <text x="714" y="302" class="note">Measured scaling: ~ N^1.03</text>
+</svg>

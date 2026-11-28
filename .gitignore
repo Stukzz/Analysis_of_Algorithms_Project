@@ -1,0 +1,21 @@
+# Large raw astronomical catalogs (download from NOIRLab Astro Data Lab)
+*.fits
+euclid_ero_perseus_*_filtered.csv
+euclid_ero.perseus_nisp.csv
+
+# Large generated output CSVs / raw JSON dumps (regenerate via scripts)
+results/*.csv
+results/*.json
+
+# Local scratch explorations & unrelated LaTeX homework template
+Homework Latex Template.tar.gz
+inst/
+process_fits.py
+script.py
+Figure_1.png
+
+# Python / IDE artifacts
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
