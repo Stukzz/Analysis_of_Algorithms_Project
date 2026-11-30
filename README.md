@@ -2,7 +2,7 @@
 **Analysis of Algorithms Project**
 
 ## 📌 Motivation
-Modern astronomical surveys generate massive, high-dimensional datasets that require scalable computational solutions. This project explores the algorithmic challenges of processing large-scale **astronomical** data—specifically focusing on spatial partitioning, geometric graph construction, and catalog cross-matching across **1,000,000+ Euclid ERO celestial records** of the **Perseus Galaxy Cluster (Abell 426)** using **pure Python standard libraries only** (zero third-party algorithmic dependencies).
+Modern astronomical surveys generate massive, high-dimensional datasets that require scalable computational solutions. This project explores the algorithmic challenges of processing large-scale **astronomical** data—specifically focusing on spatial partitioning, geometric graph construction, and catalog cross-matching across **1,000,000+ Euclid ERO celestial records** of the **Perseus Galaxy Cluster (Abell 426)**
 
 ---
 
