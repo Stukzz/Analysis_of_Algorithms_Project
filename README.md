@@ -1,6 +1,8 @@
 # 🌌 Spatial Graph Analysis of the Perseus Galaxy Cluster
 **Analysis of Algorithms Project**
 
+**Presentation:** [Open the Google Slides deck](https://docs.google.com/presentation/d/1jHDAlhr2jALjgMXeEAjFnXnx52m2ayGfmEaygD_rbEA/edit) (sign in with a Google account that has access).
+
 ## 📌 Motivation
 Modern astronomical surveys generate massive, high-dimensional datasets that require scalable computational solutions. This project explores the algorithmic challenges of processing large-scale **astronomical** data—specifically focusing on spatial partitioning, geometric graph construction, and catalog cross-matching across **1,000,000+ Euclid ERO celestial records** of the **Perseus Galaxy Cluster (Abell 426)**
 
